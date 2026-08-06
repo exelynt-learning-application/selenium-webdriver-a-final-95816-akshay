@@ -1,0 +1,91 @@
+Selenium Automation Framework Assignment
+1. Implement the Page Object Model (POM)
+
+I implemented the Page Object Model (POM) design pattern by creating separate page classes for each application page. All web elements and page-specific methods are stored in their respective page classes, making the framework reusable, maintainable, and easy to update.
+
+2. Automate the Login, Registration, and Forgot Password Modules
+
+I automated the following modules using Selenium WebDriver and TestNG:
+
+Login Module
+Valid Login
+Invalid Login
+Empty Field Validation
+Registration Module
+New User Registration
+Mandatory Field Validation
+Duplicate Email Validation
+Forgot Password Module
+Password Reset Link
+Invalid Email Validation
+Reset Password Flow
+3. Use Explicit Waits
+
+I used Selenium Explicit Waits (WebDriverWait and ExpectedConditions) to wait for elements before interacting with them. This reduced flaky tests and improved test execution stability.
+
+Example:
+
+WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("email")));
+4. Create Data-Driven Tests using Excel or CSV
+
+I implemented Data-Driven Testing using TestNG's @DataProvider and Excel.
+
+The test data includes:
+
+Email	Password
+user1@gmail.com	Password123
+admin@gmail.com	Admin@123
+invalid@gmail.com	WrongPass
+
+The framework reads test data from Excel and executes the same test with multiple data sets.
+
+5. Generate Extent Reports
+
+I integrated Extent Reports into the framework.
+
+The report contains:
+
+Test Name
+Pass/Fail Status
+Execution Time
+Screenshots for Failed Tests
+Test Summary
+
+This helps analyze test execution results efficiently.
+
+6. Upload the Complete Source Code to GitHub
+
+The complete Selenium Automation Framework has been uploaded to GitHub.
+
+Repository includes:
+
+Page Object Classes
+Test Classes
+Utility Classes
+Test Data
+Maven Project
+Extent Reports
+README File
+
+GitHub Repository:
+
+https://github.com/yourusername/selenium-automation-framework
+
+(Replace with your actual GitHub repository link.)
+
+7. Submit the GitHub Repository Link and PDF Report
+
+Submitted:
+
+GitHub Repository Link
+PDF Report containing:
+Project Overview
+Framework Structure
+Screenshots of Successful Test Execution
+Extent Report Screenshots
+Test Case Results
+Conclusion
+Conclusion
+
+This project demonstrates the development of a robust Selenium Automation Framework using Java, Selenium WebDriver, TestNG, and Maven. The framework follows the Page Object Model (POM), supports Data-Driven Testing, uses Explicit Waits for reliable execution, generates detailed Extent Reports, and is maintained in a GitHub repository. The framework is scalable, reusable, and suitable for automating web application testing in real-world projects.
